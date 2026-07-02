@@ -22,7 +22,3 @@ QUIZ_APPLICATION/
 ~ questions.json
 ~ leaderboard.json
 ~ README.md
-
-📜 License
-
-This project is for learning purposes and is open to everyone.

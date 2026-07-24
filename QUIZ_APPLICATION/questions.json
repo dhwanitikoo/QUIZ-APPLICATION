@@ -1,0 +1,214 @@
+{
+    "Science":[
+        {
+            "question": "Questions 1/10 : What is the chemical symbol for Gold?",
+            "options": ["A : Ag", "B : Gd", "C : Au", "D : Go"],
+            "answer": "C"
+        },
+        {
+            "question": "Questions 2/10 : Which planet is known as the Red Planet?",
+            "options": ["A : Venus", "B : Mars", "C : Jupiter", "D : Mercury"],
+            "answer": "B"
+        },
+        {
+            "question": "Questions 3/10 : Which gas do plants absorb from the atmosphere during photosynthesis?",
+            "options": ["A : Oxygen", "B : Nitrogen", "C : Carbon Dioxide", "D : Hydrogen"],
+            "answer": "C"
+        },
+        {
+            "question": "Questions 4/10 : What is the largest organ in the human body?",
+            "options": ["A : Liver", "B : Brain", "C : Skin", "D : Heart"],
+            "answer": "C"
+        },
+        {
+            "question":"Questions 5/10 : Water boils at what temperature at sea level?",
+            "options":["A : 90°C","B : 100°C","C : 110°C","D : 120°C"],
+            "answer":"B"
+        },
+        { 
+            "question": "Questions 6/10 : Which part of the plant conducts photosynthesis?", 
+            "options": ["A : Root", "B : Stem", "C : Leaf", "D : Flower"], 
+            "answer": "C"
+        },
+        { 
+            "question": "Questions 7/10 : Which vitamin is mainly obtained from sunlight?",
+            "options": ["A : Vitamin A", "B : Vitamin B", "C : Vitamin C", "D : Vitamin D"],
+            "answer": "D" 
+        },
+        { 
+            "question": "Questions 8/10 : What is the SI unit of force?",
+            "options": ["A : Joule", "B : Newton", "C : Pascal", "D : Watt"],
+            "answer": "B" 
+        },
+        {
+            "question": "Questions 9/10 : Which blood group is known as the universal donor?",
+            "options": ["A : A+", "B : B+", "C : AB+", "D : O-"],
+            "answer": "D" 
+        },
+        {
+            "question": "Questions 10/10 : Which is the hardest natural substance on Earth?",
+            "options": ["A : Iron", "B : Diamond", "C : Gold", "D : Quartz"],
+            "answer": "B" 
+        }
+    ],
+
+    "Politics":[
+        {
+            "question": "Questions 1/10 : Who is known as the Father of the Indian Constitution?",
+            "options": ["A : Mahatma Gandhi","B : Jawaharlal Nehru","C : B. R. Ambedkar","D : Sardar Vallabhbhai Patel"],
+            "answer":"C"
+        },
+        {
+	        "question":"Questions 2/10 : How many houses are there in the Indian Parliament?" ,
+	        "options":["A : One","B : Two","C : Three","D : Four"] ,
+	        "answer":"B"
+        },
+        {
+            "question":"Questions 3/10 : Who is the constitutional head of India?" ,
+            "options":["A : Prime Minister","B : Chief Justice","C : President","D : Governor"],
+            "answer":"C"
+        },
+        {
+            "question": "Questions 4/10 : Which article of the Indian Constitution guarantees the Right to Equality?",
+            "options": ["A : Articles 14-18","B : Articles 19-22","C : Articles 32-35","D : Articles 25-28"],
+            "answer":"A"
+        },
+        {
+            "question":"Questions 5/10 : The minimum age required to become the Prime Minister of India is:",
+            "options":["A : 21 years","B : 25 years","C : 30 years","D : 35 years"] ,
+            "answer":"B"
+        },
+        { 
+            "question": "Questions 6/10 : How often are the Lok Sabha elections held?",
+            "options": ["A : Every 3 years", "B : Every 4 years", "C : Every 5 years", "D : Every 6 years"],
+            "answer": "C" 
+        },
+        {
+            "question": "Questions 7/10 : Who appoints the Prime Minister of India?",
+            "options": ["A : Chief Justice", "B : President", "C : Vice President", "D : Governor"],
+            "answer": "B"
+        },
+        {
+            "question": "Questions 8/10 : Which is the upper house of the Indian Parliament?",
+            "options": ["A : Lok Sabha", "B : Rajya Sabha", "C : Vidhan Sabha", "D : Legislative Council"],
+            "answer": "B"
+        },
+        { 
+            "question": "Questions 9/10 : What is the minimum voting age in India?",
+            "options": ["A : 16", "B : 18", "C : 21", "D : 25"],
+            "answer": "B"
+        },
+        { 
+            "question": "Questions 10/10 : Which part of the Constitution contains the Fundamental Duties?",
+            "options": ["A : Part III", "B : Part IV", "C : Part IVA", "D : Part V"],
+            "answer": "C" 
+        }
+
+    ],
+    "Mathematics":[
+        {
+            "question":"Questions 1/10 : What is the value of 15 X 8?",
+            "options":["A : 100","B : 110","C : 120","D : 130"] ,
+            "answer":"C"
+        },
+        {
+            "question":"Questions 2/10 : What is the square root of 144?",
+            "options":["A : 10","B : 11","C : 12","D : 13"] ,
+            "answer":"C"
+        },
+        {
+            "question":"Questions 3/10 : If a triangle has angles 60°, 60°, and 60°, what type of triangle is it?",
+            "options":["A : Right Triangle","B : Isosceles Triangle","C : Scalene Triangle","D : Equilateral Triangle"] ,
+            "answer":"D"
+        },
+        {
+            "question":"Questions 4/10 : What is 25% of 200?",
+            "options":["A : 25","B : 40","C : 50","D : 75"] ,
+            "answer":"C"
+        },
+        {
+            "question":"Questions 5/10 : Which of the following is a prime number?",
+            "options":["A : 21","B : 27","C : 29","D : 35"] ,
+            "answer":"C"
+        },
+        { 
+            "question": "Questions 6/10 : What is 18 x 7?",
+            "options": ["A : 116", "B : 124", "C : 126", "D : 128"],
+            "answer": "C"
+        },
+        {
+            "question": "Questions 7/10 : What is the value of π (approximately)?",
+            "options": ["A : 2.14", "B : 3.14", "C : 4.13", "D : 5.14"],
+            "answer": "B"
+        },
+        { 
+            "question": "Questions 8/10 : How many sides does a hexagon have?",
+            "options": ["A : 5", "B : 6", "C : 7", "D : 8"],
+            "answer": "B"
+        },
+        {
+            "question": "Questions 9/10 : What is 9²?",
+            "options": ["A : 72", "B : 81", "C : 90", "D : 99"],
+            "answer": "B"
+        },
+        { 
+            "question": "Questions 10/10 : What is the next prime number after 13?",
+            "options": ["A : 14", "B : 15", "C : 17", "D : 19"],
+            "answer": "C" 
+        }
+    ],
+
+    "Indian History":[
+        {
+            "question":"Questions 1/10 : Who was the first Prime Minister of independent India?",
+            "options":["A : Sardar Vallabhbhai Patel","B : Jawaharlal Nehru","C : Mahatma Gandhi","D : Lal Bahadur Shastri"] ,
+            "answer":"B"
+        },
+        { 
+            "question": "Questions 2/10 : In which year did India gain independence?", 
+            "options": ["A : 1945", "B : 1946", "C : 1947", "D : 1950"],
+            "answer": "C" 
+        },
+        { 
+            "question": "Questions 3/10 : Who led the Salt March (Dandi March) in 1930?",
+            "options": ["A : Bhagat Singh", "B : Subhas Chandra Bose", "C : Mahatma Gandhi", "D : Bal Gangadhar Tilak"],
+            "answer": "C"
+        },
+        { 
+            "question": "Questions 4/10 : The Battle of Plassey was fought in which year?", 
+            "options": ["A : 1757", "B : 1764", "C : 1857", "D : 1947"],    
+            "answer": "A" 
+        },
+        { 
+            "question": "Questions 5/10 : Who founded the Maurya Empire?",
+            "options": ["A : Ashoka", "B : Bindusara", "C : Chandragupta Maurya", "D : Harsha"],
+            "answer": "C" 
+        },
+        { 
+            "question": "Questions 6/10 : Who was known as the 'Iron Man of India'?",
+            "options": ["A : Bhagat Singh", "B : Sardar Vallabhbhai Patel", "C : Subhas Chandra Bose", "D : Jawaharlal Nehru"],
+            "answer": "B"
+        },
+        { 
+            "question": "Questions 7/10 : Which movement was launched by Mahatma Gandhi in 1942?",
+            "options": ["A : Non-Cooperation Movement", "B : Civil Disobedience Movement", "C : Quit India Movement", "D : Swadeshi Movement"],
+            "answer": "C" 
+        }, 
+        { 
+            "question": "Questions 8/10 : Who was the last Governor-General of independent India?", 
+            "options": ["A : Lord Mountbatten", "B : C. Rajagopalachari","C : Dr. Rajendra Prasad", "D : Jawaharlal Nehru"], 
+            "answer": "C" 
+        }, 
+        { 
+            "question": "Questions 9/10 : Who was the first President of India?",
+            "options": ["A : Dr. Rajendra Prasad", "B : Dr. S. Radhakrishnan", "C : Jawaharlal Nehru", "D : Zakir Husain"],
+            "answer": "A" 
+        },
+        { 
+            "question": "Questions 10/10 : The Jallianwala Bagh massacre took place in which year?",
+            "options": ["A : 1915", "B : 1917", "C : 1919", "D : 1921"],
+            "answer": "D" 
+        }
+    ]
+
+}

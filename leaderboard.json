@@ -1,0 +1,44 @@
+{
+    "WATCH": {
+        "History": "6",
+        "Politics": "2",
+        "Total Score": "8"
+    },
+    "SARYU": {
+        "Science": "0",
+        "Total Score": "3",
+        "Politics": "3",
+        "History": "0"
+    },
+    "WARREN": {
+        "Maths": "10",
+        "Total Score": "10"
+    },
+    "ESFGH": {
+        "Politics": "4",
+        "Total Score": "12",
+        "Maths": "8"
+    },
+    "STGVBHJ": {
+        "Science": "8",
+        "Total Score": "8"
+    },
+    "WATCHG": {
+        "Science": "5",
+        "Total Score": 5
+    },
+    "AWSEDERF": {
+        "Science": "5",
+        "Total Score": 8,
+        "Maths": "3"
+    },
+    "rahuj": {
+        "Science": "3",
+        "Total Score": "9",
+        "Maths": "6"
+    },
+    "RAFYH": {
+        "History": "5",
+        "Total Score": "5"
+    }
+}
